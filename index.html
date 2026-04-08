@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Recenze a komentáře</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Napište nám svůj názor</h1>
+            <p>Vaše zpětná vazba je pro nás důležitá.</p>
+        </header>
+
+        <section class="form-section">
+            <form id="komentForm" action="akce.php" method="POST">
+                <div class="input-group">
+                    <label for="jmeno">Jméno</label>
+                    <input type="text" id="jmeno" name="jmeno" placeholder="Jak vám máme říkat?" required>
+                </div>
+                <div class="input-group">
+                    <label for="text">Váš vzkaz</label>
+                    <textarea id="text" name="text" placeholder="Napište něco pěkného..." rows="4" required></textarea>
+                </div>
+                <button type="submit">Odeslat komentář</button>
+            </form>
+        </section>
+
+        <hr>
+        <section id="vypisKomentaru">
+            </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
